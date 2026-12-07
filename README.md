@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund-neurosymbolic-guard-4dexd2?v=b2c97c797c04332158208f95c34ea329)](https://m8ven.ai/mcp/apumiaaifund-neurosymbolic-guard-4dexd2?s=readme)
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/neurosymbolic-guard)](https://m8ven.ai/mcp/apumiaaifund/neurosymbolic-guard?s=readme)
 
 # APUMIA Guard — NeuroSymbolic & Embodied AI Safety Infrastructure
